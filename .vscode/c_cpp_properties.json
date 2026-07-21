@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "STM32F4",
+            "compilerPath": "E:/toolchain/gcc/bin/arm-none-eabi-gcc.exe",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/basic_framework/**",
+                "${workspaceFolder}/basic_framework/Drivers/STM32F4xx_HAL_Driver/Inc",
+                "${workspaceFolder}/basic_framework/Drivers/CMSIS/Device/ST/STM32F4xx/Include",
+                "${workspaceFolder}/basic_framework/Drivers/CMSIS/Include"
+            ],
+            "defines": [
+                "USE_HAL_DRIVER",
+                "STM32F407xx",
+                "ARM_MATH_CM4"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,19 @@
+CMakeFiles/basic_framework.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj: \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stddef.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_default_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/features.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_newlib_version.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_intsup.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_stdint.h \
+ D:/cubemxproject/yueluframework/basic_framework/Inc/FreeRTOSConfig.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/portable.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/task.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/list.h

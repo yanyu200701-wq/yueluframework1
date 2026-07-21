@@ -1,0 +1,3 @@
+D:/cubemxproject/yueluframework/build/CMakeFiles/basic_framework.elf.dir
+D:/cubemxproject/yueluframework/build/CMakeFiles/edit_cache.dir
+D:/cubemxproject/yueluframework/build/CMakeFiles/rebuild_cache.dir

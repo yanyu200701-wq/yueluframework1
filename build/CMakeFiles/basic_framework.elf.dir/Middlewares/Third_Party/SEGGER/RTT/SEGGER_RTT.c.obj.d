@@ -1,0 +1,26 @@
+CMakeFiles/basic_framework.elf.dir/Middlewares/Third_Party/SEGGER/RTT/SEGGER_RTT.c.obj: \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/SEGGER/RTT/SEGGER_RTT.c \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/SEGGER/RTT/SEGGER_RTT.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/SEGGER/Config/SEGGER_RTT_Conf.h \
+ E:/toolchain/gcc/arm-none-eabi/include/stdlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/ieeefp.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_ansi.h \
+ E:/toolchain/gcc/arm-none-eabi/include/newlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_newlib_version.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/config.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/features.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stddef.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/reent.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_ansi.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/cdefs.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_default_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/lock.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/stdlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/alloca.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stdarg.h \
+ E:/toolchain/gcc/arm-none-eabi/include/string.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_locale.h \
+ E:/toolchain/gcc/arm-none-eabi/include/strings.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/string.h

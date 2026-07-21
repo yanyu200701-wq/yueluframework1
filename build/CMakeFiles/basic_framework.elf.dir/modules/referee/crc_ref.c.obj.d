@@ -1,0 +1,24 @@
+CMakeFiles/basic_framework.elf.dir/modules/referee/crc_ref.c.obj: \
+ D:/cubemxproject/yueluframework/basic_framework/modules/referee/crc_ref.c \
+ D:/cubemxproject/yueluframework/basic_framework/modules/referee/crc_ref.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_default_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/features.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_newlib_version.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_intsup.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/stdio.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_ansi.h \
+ E:/toolchain/gcc/arm-none-eabi/include/newlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/config.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/ieeefp.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/cdefs.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stddef.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stdarg.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/reent.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_ansi.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/lock.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/stdio.h

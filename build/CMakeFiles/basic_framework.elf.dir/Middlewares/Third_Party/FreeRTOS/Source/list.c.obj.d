@@ -1,0 +1,31 @@
+CMakeFiles/basic_framework.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj: \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/list.c \
+ E:/toolchain/gcc/arm-none-eabi/include/stdlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/ieeefp.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_ansi.h \
+ E:/toolchain/gcc/arm-none-eabi/include/newlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_newlib_version.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/config.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/features.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stddef.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/reent.h \
+ E:/toolchain/gcc/arm-none-eabi/include/_ansi.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/cdefs.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_default_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/_types.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/lock.h \
+ E:/toolchain/gcc/arm-none-eabi/include/machine/stdlib.h \
+ E:/toolchain/gcc/arm-none-eabi/include/alloca.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h \
+ E:/toolchain/gcc/lib/gcc/arm-none-eabi/15.3.1/include/stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/stdint.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_intsup.h \
+ E:/toolchain/gcc/arm-none-eabi/include/sys/_stdint.h \
+ D:/cubemxproject/yueluframework/basic_framework/Inc/FreeRTOSConfig.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/portable.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h \
+ D:/cubemxproject/yueluframework/basic_framework/Middlewares/Third_Party/FreeRTOS/Source/include/list.h
