@@ -37,7 +37,10 @@
 *  Robot_Status_e 添加了一个ROOT_INIT状态(robot_def.h)
 *  修改RobotCMDInit(),使其初始化时进入Init状态
 *  遥控器控制模式RemoteControlSet()开头加入了一个判断是不是init状态，是的话退出(robot_cmd.c)
-*  
+*  修改了遥控器右向上随动模式和播轮向下播变成syop恢复时也是右向上的键位冲突(robot_cmd.c)
+*  增加了RobotCMDTask中上电时先进入init，等到四元数卡方稳定时才进行下一步的逻辑(robot_cmd.c)
+*  增加了RobotCMDTask中init时自动归中的逻辑(robot_cmd.c)
+*  增加了RobotCMDTask中两处超时保护(robot_cmd.c)
 
 
 //地盘运动
@@ -53,6 +56,7 @@
 
 >初始化时将robot_state设置为init
 >进入RTOS任务时确认四元数卡方稳定
+>自动让云台和底盘对齐
 >再把state调成ready,只有ready状态才可以进行发送和接收
 
 但是我之前把拨杆右侧向上变成了底盘随动云台
@@ -71,6 +75,8 @@ x  再写一个函数state_init_to_ready封装一下从init-ready的逻辑
 
 考虑到如果imu出问题了就会一直卡在init
 可以加一个超时
+
+对于云台自动对齐，由于底盘和定子是固定不动的，只需要云台转到指定的位置。上电时计算出云台底盘的相对角度，这里默认安装的时候编码器正向和imu测出的偏航角正方向是一个方向，只需要设置目标角度是imu测算出的偏航角 + 计算出的相对角度，在RobotCMDTask里的init到ready状态进行pid计算，让偏航角等于目标角,计算出来的相对角度等于0   云台要设置为freemode，就可以进行pid，但是没调用RemoteControlSet就无法控制云台转动，所以为自动模式，也要考虑超时问题
 */
 
 /*
@@ -82,3 +88,10 @@ RobotCMDInit被RobotInit调用，RobotInit又在main.c里进行初始化
 //小陀螺
 //
 //
+
+
+>CalcOffsetAngle 输出的是归一化后的底盘和云台的相对角度     通过can从编码器读取数值，进过dji_motor.c把编码器刻度数转化成角度，再通过gimbal.c调用全局变量把角度反馈给robot_cmd.c，经过CalcOffsetAngle算出云台和底盘的相对角度
+
+# dji_motor.c把编码器值转换成角度是绝对角度，没有正负之分，而CalcOffsetAngle算出来的相对角度有正负之分(归中位置右边为正，归中位置左边为负)
+
+>编码器有定子和转子，定子固定在地盘上，和底盘相对静止，而转子固定在云台上，可以指示编码刻度，底盘在安装编码器的时候已经把底盘正向和编码器值定好了   YAW_CHASSIS_ALIGN_ECD 2711 这是固定的值
