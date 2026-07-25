@@ -177,7 +177,7 @@ static void MecanumCalculate()  //这里的chassis_vx等数据是遥控器以云
     // vt_lb = chassis_vx - chassis_vy - chassis_cmd_recv.wz * LB_CENTER;
     // vt_rb = chassis_vx + chassis_vy - chassis_cmd_recv.wz * RB_CENTER;
 
-    //纵向轴距和横向轮距  这里的vt_x中的wz那一项要rad/s
+    //纵向轴距和横向轮距  这里的vt_x中的wz那一项要rad/s  这里的x_CENTER相等
     vt_lf = -chassis_vx - chassis_vy - chassis_cmd_recv.wz * LF_CENTER;   //左前轮
     vt_rf = -chassis_vx + chassis_vy - chassis_cmd_recv.wz * RF_CENTER;   //右前轮
     vt_lb = chassis_vx - chassis_vy - chassis_cmd_recv.wz  * LB_CENTER;   //左后轮
@@ -252,7 +252,7 @@ void ChassisTask()
     case CHASSIS_NO_FOLLOW: // 底盘不旋转,但维持全向机动,一般用于调整云台姿态
         chassis_cmd_recv.wz = 0;
         break;
-    case CHASSIS_FOLLOW_GIMBAL_YAW: // 跟随云台,不单独设置pid,以误差角度平方为速度输出
+    case CHASSIS_FOLLOW_GIMBAL_YAW: // 跟随云台,不单独设置pid,以误差角度平方为速度输出(直接输出速度环的目标速度，用于跟随云台)
         chassis_cmd_recv.wz = -1.5f * chassis_cmd_recv.offset_angle * abs(chassis_cmd_recv.offset_angle);
         break;
     case CHASSIS_ROTATE: // 自旋,同时保持全向机动;当前wz维持定值,后续增加不规则的变速策略  小陀螺模式，mode根据遥控器摇杆的状态选择

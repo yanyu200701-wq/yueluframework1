@@ -180,12 +180,12 @@ static void RemoteControlSet()  //通过这个函数和gimbal_cmd_send来传递�
         // 待添加,视觉会发来和目标的误差,同样将其转化为total angle的增量进行控制
         // ...
     }
-    // 左侧开关状态为[下],或视觉未识别到目标,纯遥控器拨杆控制
-    if (switch_is_down(rc_data[TEMP].rc.switch_left) || vision_recv_data->target_state == NO_TARGET)
+    // 左侧开关状态为[下],或视觉未识别到目标,纯遥控器拨杆控制  switch_is_down(rc_data[TEMP].rc.switch_left)这是个宏定义
+    // 这里vision_recv_data->target_state == NO_TARGET由于没写视觉模块的判断，所以无论左拉杆是什么情况，都会导致右摇杆可以控制云台
+    if (switch_is_down(rc_data[TEMP].rc.switch_left) || vision_recv_data->target_state == NO_TARGET)  //当左摇杆为down或者mid视觉未找到target导致左摇杆用来控制云台
     { // 按照摇杆的输出大小进行角度增量,增益系数需调整
         gimbal_cmd_send.yaw += 0.005f * (float)rc_data[TEMP].rc.rocker_l_;   //摇杆输出的是角速度，但这里是+=，传给云台的是角度
         gimbal_cmd_send.pitch += 0.001f * (float)rc_data[TEMP].rc.rocker_l1;
-        
         /*   l_是left水平 l:左  _:水平  1:竖直   */
 
         //云台pitch软件限位
@@ -200,9 +200,9 @@ static void RemoteControlSet()  //通过这个函数和gimbal_cmd_send来传递�
     }
 
     // 底盘参数,目前没有加入小陀螺(调试似乎暂时没有必要),系数需要调整
-    chassis_cmd_send.vx = 10.0f * (float)rc_data[TEMP].rc.rocker_r_; // _水平方向
-    chassis_cmd_send.vy = 10.0f * (float)rc_data[TEMP].rc.rocker_r1; // 1数值方向
-
+    chassis_cmd_send.vx = 10.0f * (float)rc_data[TEMP].rc.rocker_r_; // 右_水平方向
+    chassis_cmd_send.vy = 10.0f * (float)rc_data[TEMP].rc.rocker_r1; // 右1竖直方向
+    
     // 发射参数
     if (switch_is_up(rc_data[TEMP].rc.switch_right)) // 右侧开关状态[上],弹舱打开
         ;                                            // 弹舱舵机控制,待添加servo_motor模块,开启

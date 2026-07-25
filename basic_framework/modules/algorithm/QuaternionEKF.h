@@ -49,7 +49,7 @@ typedef struct
     float Pitch;
     float Yaw;
 
-    float YawTotalAngle;
+    float YawTotalAngle;  //云台旋转的实际偏航角(不能归一化)
 
     float Q1; // 四元数更新过程噪声
     float Q2; // 陀螺仪零偏过程噪声

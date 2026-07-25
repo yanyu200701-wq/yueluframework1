@@ -211,7 +211,7 @@ void IMU_QuaternionEKF_Update(float gx, float gy, float gz, float ax, float ay, 
     {
         QEKF_INS.YawRoundCount++;
     }
-    //这里的欧拉角时归一化后的最终yaw欧拉角,pitch轴小幅度变化，不用归一化
+    //pitch轴旋转角度不能归一化，输出的是实际角度,pitch轴小幅度变化，不用归一化
     QEKF_INS.YawTotalAngle = 360.0f * QEKF_INS.YawRoundCount + QEKF_INS.Yaw;
     QEKF_INS.YawAngleLast = QEKF_INS.Yaw;
     QEKF_INS.UpdateCount++; // 初始化低通滤波用,计数测试用

@@ -13,5 +13,12 @@
         "can_comm.h": "c",
         "dji_motor.h": "c",
         "bsp_log.h": "c"
-    }
+    },
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ],
+    "cmake.preferredGenerators": [
+        "Ninja"
+    ]
 }

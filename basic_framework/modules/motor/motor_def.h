@@ -45,8 +45,8 @@ typedef enum
 /* 反馈来源设定,若设为OTHER_FEED则需要指定数据来源指针,详见Motor_Controller_s*/
 typedef enum
 {
-    MOTOR_FEED = 0,
-    OTHER_FEED,
+    MOTOR_FEED = 0,  //电机编码器反馈
+    OTHER_FEED,      //外部传感器反馈
 } Feedback_Source_e;
 
 /* 电机正反转标志 */
